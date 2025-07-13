@@ -9,7 +9,6 @@ The **Parametric Hatch Generator** is a powerful macro for creating complex 2D h
 This tool is designed for architects, engineers, and designers who need to apply detailed surface patterns for technical drawings, material representation, or artistic designs.
 
 <img src="https://github.com/chopinregis/FreeCAD-Parametric-Hatch-Generator/blob/main/images/Freecad_Hatch_Generator.jpg?raw=true" width="600">
-*(The main dialog of the Hatch Generator)*
 
 ## Features
 
